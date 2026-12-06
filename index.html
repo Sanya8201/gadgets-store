@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Гаджеты — магазин техники</title>
+  <meta name="description" content="Магазин техники: телефоны, ноутбуки, наушники, часы и планшеты. Демо-каталог.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+  <div id="site-header"></div>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero__card">
+        <div class="hero__text">
+          <span class="tag">Новое поступление</span>
+          <h1>Техника, которой хочется пользоваться</h1>
+          <p>Айфоны, ноутбуки, наушники, часы и планшеты. В наличии и под заказ — с гарантией магазина.</p>
+          <div class="hero__btns">
+            <a class="btn btn--accent btn--lg" href="catalog.html">Смотреть каталог</a>
+            <a class="btn btn--outline btn--lg" href="contacts.html">Связаться</a>
+          </div>
+          <ul class="hero__points">
+            <li>Проверка при получении</li>
+            <li>Доставка по городу</li>
+            <li>Рассрочка</li>
+          </ul>
+        </div>
+        <div class="hero__media">
+          <img src="images/norm/iphone18-hero.jpg" alt="iPhone 18 Pro Max" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <section class="brands wrap" aria-label="Бренды">
+      <a class="brand" href="catalog.html?brand=Apple">Apple</a>
+      <a class="brand" href="catalog.html?brand=Samsung">Samsung</a>
+      <a class="brand" href="catalog.html?brand=Xiaomi">Xiaomi</a>
+      <a class="brand" href="catalog.html?brand=Google">Google</a>
+      <a class="brand" href="catalog.html?brand=Sony">Sony</a>
+    </section>
+
+    <section class="section wrap" aria-labelledby="catTitle">
+      <div class="section__head">
+        <h2 id="catTitle">Категории</h2>
+        <a class="link" href="catalog.html">Весь каталог
+          <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+        </a>
+      </div>
+      <div class="cat-grid" id="catTiles"></div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="hitTitle">
+      <div class="section__head">
+        <h2 id="hitTitle">Хиты продаж</h2>
+        <a class="link" href="catalog.html">Весь каталог
+          <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+        </a>
+      </div>
+      <div class="rail" id="rail"></div>
+    </section>
+
+    <section class="about wrap" aria-labelledby="aboutTitle">
+      <h2 id="aboutTitle">Почему у нас</h2>
+      <div class="about__grid">
+        <div class="about__item">
+          <span class="about__icon"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.4 7.7 8 9 4.6-1.3 8-4 8-9V6l-8-3Z"/><polyline points="9 12 11 14 15 10"/></svg></span>
+          <h3>Гарантия</h3>
+          <p>Проверяем каждый аппарат перед продажей и даём гарантию магазина.</p>
+        </div>
+        <div class="about__item">
+          <span class="about__icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="14" height="10" rx="2"/><path d="M16 10h3l3 3v4h-6"/><circle cx="6.5" cy="18.5" r="1.5"/><circle cx="18.5" cy="18.5" r="1.5"/></svg></span>
+          <h3>Доставка</h3>
+          <p>По городу — в день заказа. По России — транспортной компанией.</p>
+        </div>
+        <div class="about__item">
+          <span class="about__icon"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="7" y1="15" x2="11" y2="15"/></svg></span>
+          <h3>Оплата</h3>
+          <p>Наличные, перевод или рассрочка. Без скрытых платежей.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="delivery wrap">
+      <div class="delivery__card">
+        <div>
+          <h2>Доставка и самовывоз</h2>
+          <p>Заберите в магазине или закажите доставку по городу. Стоимость и сроки уточнит менеджер при подтверждении заказа.</p>
+        </div>
+        <a class="btn btn--accent btn--lg" href="delivery.html">Подробнее</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="settings.js"></script>
+  <script src="products.js"></script>
+  <script src="sanity.js"></script>
+  <script src="layout.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Товар — Гаджеты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="product">
+
+  <div id="site-header"></div>
+
+  <main class="wrap">
+    <nav class="crumbs" aria-label="Навигация">
+      <a href="index.html">Главная</a>
+      <span>/</span>
+      <a href="catalog.html">Каталог</a>
+      <span>/</span>
+      <a id="crumbCat" href="catalog.html">Категория</a>
+      <span>/</span>
+      <span id="crumbName">Товар</span>
+    </nav>
+
+    <div id="productWrap">
+      <section class="product">
+        <div class="product__gallery">
+          <div class="gallery">
+            <div class="gallery__main">
+              <button class="gallery__arrow gallery__arrow--prev" type="button" id="prevBtn" aria-label="Предыдущее фото">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 6 9 12 15 18"/></svg>
+              </button>
+              <div class="gallery__stage" id="galleryStage"></div>
+              <button class="gallery__arrow gallery__arrow--next" type="button" id="nextBtn" aria-label="Следующее фото">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 6 15 12 9 18"/></svg>
+              </button>
+              <span class="gallery__counter" id="galleryCounter"></span>
+            </div>
+            <div class="gallery__thumbs" id="galleryThumbs"></div>
+          </div>
+        </div>
+
+        <div class="product__info">
+          <span class="modal__brand" id="productBrand"></span>
+          <h1 class="product__name" id="productName"></h1>
+          <div class="product__stock" id="productStock"></div>
+
+          <div class="product__prices">
+            <span class="product__price" id="productPrice"></span>
+            <span class="product__old" id="productOld" hidden></span>
+          </div>
+
+          <dl class="specs" id="productSpecs"></dl>
+
+          <div class="product__actions">
+            <a class="btn btn--accent btn--lg" id="productCall" href="tel:+70000000000">Позвонить</a>
+            <a class="btn btn--outline btn--lg" id="productWa" href="https://wa.me/70000000000" target="_blank" rel="noopener">Написать в WhatsApp</a>
+          </div>
+
+          <ul class="product__points">
+            <li>Проверка при получении</li>
+            <li>Гарантия магазина</li>
+            <li>Доставка по городу</li>
+          </ul>
+
+          <p class="modal__note">Цена и наличие — демонстрационные. Точную информацию уточняйте у менеджера.</p>
+        </div>
+      </section>
+
+      <section class="section" id="relatedWrap" hidden>
+        <div class="section__head">
+          <h2>Похожие товары</h2>
+          <a class="link" href="catalog.html">Весь каталог
+            <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
+          </a>
+        </div>
+        <div class="grid" id="related"></div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="settings.js"></script>
+  <script src="products.js"></script>
+  <script src="sanity.js"></script>
+  <script src="layout.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
